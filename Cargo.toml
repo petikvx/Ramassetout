@@ -1,0 +1,8 @@
+[package]
+name = "ramassetout"
+version = "0.1.0"
+edition = "2021"
+description = "Petit jeu 2D : ramasser des pièces avec une balle"
+
+[dependencies]
+macroquad = "0.4"
