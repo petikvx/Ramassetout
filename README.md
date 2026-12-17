@@ -1,8 +1,10 @@
 # Ramassetout
 
-Petit jeu 2D en Rust : une balle jaune ramasse des pièces vertes.
+Déplace une balle jaune, ramasse 10 pièces, gagne.
 
-La fenêtre fait 800×600. Cinq pièces apparaissent au départ. Chaque pièce touchée disparaît, le score augmente de 10, et une nouvelle pièce prend sa place tant qu’il en reste à ramasser. Après 10 pièces (score 100), l’écran affiche **Victoire !**.
+![Aperçu de Ramassetout : la balle ramasse des pièces et le score monte](docs/apercu.gif)
+
+Cinq pièces apparaissent au départ dans une fenêtre 800×600. Chaque pièce touchée disparaît, le score augmente de 10, et une nouvelle pièce prend sa place tant qu’il en reste à ramasser. Après 10 pièces, l’écran affiche **Victoire !**.
 
 ## Commandes
 
